@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "login": "IzaacCoding36",
+  "seed": "#3DAA6B",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "projects"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "I build interfaces and small useful tools.",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Brazil"
+      },
+      {
+        "icon": "code",
+        "label": "Web Dev"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "shield",
+        "label": "EBANX Fraud Prevention Apprentice"
+      },
+      {
+        "icon": "code",
+        "label": "Web Development, ML, AI, Cybersecurity & Data Science"
+      },
+      {
+        "icon": "book_ribbon",
+        "label": "Studying Technology in Management of Cyber Security and Defense at UNINTER"
+      },
+      {
+        "icon": "trophy",
+        "label": "Finalist at Cisco Learn-A-Thon 2026, ONIA 2025, Ageinho 2024 & Maratona Tech 2024"
+      },
+      {
+        "icon": "favorite",
+        "label": "Games, Music, 3D Rendering"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "Bash"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:github",
+            "label": "Github Codespaces"
+          },
+          {
+            "icon": "brand:githubcopilot",
+            "label": "Github Copilot"
+          },
+          {
+            "icon": "brand:acode",
+            "label": "Acode"
+          },
+          {
+            "icon": "code",
+            "label": "VSCode"
+          },
+          {
+            "icon": "brand:googlegemini",
+            "label": "Google Gemini"
+          },
+          {
+            "icon": "brand:googlecloud",
+            "label": "GCP"
+          },
+          {
+            "icon": "code",
+            "label": "Azure"
+          },
+          {
+            "icon": "brand:blender",
+            "label": "Blender"
+          },
+          {
+            "icon": "brand:replit",
+            "label": "Replit"
+          },
+          {
+            "icon": "brand:cisco",
+            "label": "Packet Tracer"
+          },
+          {
+            "icon": "brand:wireshark",
+            "label": "Wireshark"
+          },
+          {
+            "icon": "code",
+            "label": "TCPdump"
+          },
+          {
+            "icon": "code",
+            "label": "Hydra"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "IzaacWeb"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://izaacweb.vercel.app/eng.html",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}

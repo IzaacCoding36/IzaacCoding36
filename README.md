@@ -1,35 +1,20 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=500&size=17&pause=1000&color=5BF700&background=000000&center=true&vCenter=true&width=1000&height=100&lines=Ol%C3%A1%2C+seja+bem+vindo!;Eu+sou+Izaac+Colodel+de+Oliveira%2C+digitalmente+IzaacCoding36;Possuo+Conhecimentos+em+Front-End%2C+Data+Science%2C+Machine+Learning%2C+AI+e+Cybersecuriy;Premiado+no+concurso+Agrinho+2024+do+Paran%C3%A1+-+Categoria+Programa%C3%A7%C3%A3o+Front-End;Finalista+da+Maratona+Tech+2024;Finalista+da+1%C2%AA+Olimp%C3%ADada+Nacional+de+Intelig%C3%AAncia+Artificial+(ONIA);Finalista+do+12%C2%B0+Cisco+Learn-A-Thon;Aqui+voc%C3%AA+ver%C3%A1+meus+projetos+desenvolvidos+e+muito+mais)](https://git.io/typing-svg)
+<div align="center">
 
-# Sobre mim:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m IzaacCoding36"></picture>
 
-- || _Olá, **seja bem-vindo!** Eu sou Izaac Colodel de Oliveira, digitalmente IzaacCoding36_ || 👋🏼
-- || _Possuo conhecimentos em Front-End, Cybersecurity, Data Science, Machine Learning e AI_ || 🧠
-- || _Eu também estou aprendendo a programar usando as linguagens de JavaScript, HTML, CSS, Bash, Python, etc..._ || ⚙
-- || _Finalista da [Maratona Tech](https://maratona.tech/) 2024; Do concurso estadual [Agrinho](https://www.sistemafaep.org.br/agrinho/) 2024 - Categoria Programação Front-End; Da [Olimpíada Nacional de Inteligência Artificial](https://www.oniabrasil.com.br/) de 2025 (ONIA); E na [Cisco Learn-A-Thon](https://www.cisco.com/c/m/pt_br/brasil-digital-e-inclusivo/cibereducacao/aluno.html) 2026._ || 🏆
-- || _Atualmente estou cursando ensino superior de Tecnologia em Gestão de Segurança e Defesa Cibernética no Centro Universitário Internacional [(Uninter)](https://www.uninter.com/)_ || 🔐
-- || _Aprendiz de Fraud Prevention na [EBANX](https://ebanx.com)_ ||
-- || _Irei utilizar esse espaço para compartilhar e organizar meus projetos desenvolvidos_ || 📁
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-**_Confira também o meu site onde você pode ver o que eu faço e para saber um pouco mais sobre mim: [IzaacWeb](https://izaacweb.vercel.app/eng.html)_**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-![](https://media.tenor.com/24tIz3UhN50AAAAC/reasonsimbroke-xbox.gif)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-*Espero que olhe e aproveite meus projetos/arquivos e ideias!* 😉
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-***
-# Contatos:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-**E-mail:** _izaaccoding36@gmail.com_
+<a href="https://izaacweb.vercel.app/eng.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/IzaacCoding36?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-***
-# Meus Perfis:
+<p style="color:lime">Programming is cool 0101</p>
+<p style="color:lime">Thanks for checking up my profile!</p>
 
-**_|| [Alura](https://cursos.alura.com.br/user/izaaccoding36) || [Linkedin](https://www.linkedin.com/in/izaac-colodel-de-oliveira-0773682b3/) ||_**
-
-***
-
-<p>
-	<img src="https://komarev.com/ghpvc/?username=IzaacCoding36&color=green" alt="Izaac Github Years" width="110" />&nbsp;&nbsp;
-</p>
-
-***
+</div>
