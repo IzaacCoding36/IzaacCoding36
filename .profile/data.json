@@ -1,0 +1,516 @@
+{
+ "key": "22d732a7",
+ "stars": 102,
+ "contributions": 90,
+ "repos": 26,
+ "followers": 63,
+ "languages": [
+  [
+   "JavaScript",
+   4584443
+  ],
+  [
+   "HTML",
+   409585
+  ],
+  [
+   "CSS",
+   251713
+  ],
+  [
+   "Jupyter Notebook",
+   132540
+  ],
+  [
+   "Python",
+   46630
+  ],
+  [
+   "C++",
+   14502
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 8,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 2
+ },
+ "pins": [
+  {
+   "name": "IzaacWeb",
+   "url": "https://github.com/IzaacCoding36/IzaacWeb",
+   "text": "Este repositório foi criado para demonstrar o meu próprio site principal, onde divulgo meus projetos e meu portfólio.",
+   "fork": false,
+   "stars": 4,
+   "language": "HTML",
+   "topics": [
+    "site",
+    "website",
+    "development",
+    "portfolio"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "Pensamentos-IA",
+   "url": "https://github.com/IzaacCoding36/Pensamentos-IA",
+   "text": "Esse repositório foi criado para publicar meu projeto para a Alura que traz debates e perspectivas sobre a Inteligência Artificial",
+   "fork": false,
+   "stars": 5,
+   "language": "JavaScript",
+   "topics": [
+    "ai",
+    "project",
+    "reflections",
+    "thoughts"
+   ]
+  },
+  {
+   "name": "Halloween-Killers",
+   "url": "https://github.com/IzaacCoding36/Halloween-Killers",
+   "text": "Sendo um projeto especial temático de Halloween, este site exibe uma série de personagens icônicos de filmes de terror dos cinemas",
+   "fork": false,
+   "stars": 5,
+   "language": "HTML",
+   "topics": [
+    "halloween",
+    "killers",
+    "movies",
+    "scary"
+   ]
+  },
+  {
+   "name": "Numero-Secreto-JS",
+   "url": "https://github.com/IzaacCoding36/Numero-Secreto-JS",
+   "text": "Esse repositório apresenta um site com um minigame de número secreto utilizando JavaScript, de acordo com o curso da Alura",
+   "fork": false,
+   "stars": 4,
+   "language": "CSS",
+   "topics": [
+    "alura",
+    "js"
+   ]
+  },
+  {
+   "name": "Pipeline-Dados",
+   "url": "https://github.com/IzaacCoding36/Pipeline-Dados",
+   "text": "Esse repositório apresenta uma pipeline de dados utilizando python e jupyter notebook, utilizado no curso de data science da Alura.",
+   "fork": false,
+   "stars": 4,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "alura",
+    "data-science",
+    "jupyter-notebook",
+    "pipeline",
+    "python"
+   ]
+  },
+  {
+   "name": "AgroTech",
+   "url": "https://github.com/IzaacCoding36/AgroTech",
+   "text": "Esse repositório será utilizado para a publicação e desenvolvimento do meu projeto para o concurso Agrinho de Programação de 2024.",
+   "fork": false,
+   "stars": 4,
+   "language": "HTML",
+   "topics": [
+    "agrinho",
+    "agrinho2024",
+    "desenvolvimento",
+    "projeto",
+    "development",
+    "project",
+    "sustainability"
+   ]
+  },
+  {
+   "name": "Neo-Code-Generator",
+   "url": "https://github.com/IzaacCoding36/Neo-Code-Generator",
+   "text": "Esse repositório apresenta um site gerador de senhas a partir de JavaScript",
+   "fork": false,
+   "stars": 4,
+   "language": "HTML",
+   "topics": [
+    "code-generation",
+    "javascript",
+    "website"
+   ]
+  },
+  {
+   "name": "IzaacCoding36-Objetivos",
+   "url": "https://github.com/IzaacCoding36/IzaacCoding36-Objetivos",
+   "text": "Repositório para publicar um website que exibe tarefas (ou objetivos a serem cumpridos em um certo tempo)",
+   "fork": false,
+   "stars": 4,
+   "language": "CSS",
+   "topics": [
+    "alura",
+    "css",
+    "html",
+    "javascript",
+    "objetivos",
+    "website"
+   ]
+  },
+  {
+   "name": "Neo-Digital-Clock",
+   "url": "https://github.com/IzaacCoding36/Neo-Digital-Clock",
+   "text": "Esse repositório apresenta um site com um relógio digital",
+   "fork": false,
+   "stars": 4,
+   "language": "HTML",
+   "topics": [
+    "clock",
+    "css",
+    "hours",
+    "html",
+    "javascript"
+   ]
+  },
+  {
+   "name": "Shell-Testes",
+   "url": "https://github.com/IzaacCoding36/Shell-Testes",
+   "text": "Este repositório foi criado para disponibilizar alguns códigos que eu criei para aprender a lidar com Terminal e scripts shell/bash",
+   "fork": false,
+   "stars": 4,
+   "language": "Shell",
+   "topics": [
+    "bash",
+    "bash-script",
+    "shell",
+    "terminal"
+   ]
+  },
+  {
+   "name": "Python-Testes",
+   "url": "https://github.com/IzaacCoding36/Python-Testes",
+   "text": "Esse repositório foi criado para disponibilizar alguns exemplos e testes de códigos Python que eu criei.",
+   "fork": false,
+   "stars": 4,
+   "language": "Python",
+   "topics": [
+    "python",
+    "starter",
+    "test",
+    "begginers"
+   ]
+  },
+  {
+   "name": "Projetos-Tinkercad",
+   "url": "https://github.com/IzaacCoding36/Projetos-Tinkercad",
+   "text": "Esse repositório foi criado para disponibilizar/desenvolver os códigos necessários para programar sistemas da plataforma Tinkercad e arduino",
+   "fork": false,
+   "stars": 4,
+   "language": "C++",
+   "topics": [
+    "cpp",
+    "robotics",
+    "tinkercad",
+    "arduino"
+   ]
+  },
+  {
+   "name": "Neo-Soundbar",
+   "url": "https://github.com/IzaacCoding36/Neo-Soundbar",
+   "text": "Esse repositório foi criado para exibir uma página funcional com implementação de áudios via JavaScript",
+   "fork": false,
+   "stars": 4,
+   "language": "CSS",
+   "topics": [
+    "audio-player",
+    "javascript",
+    "memes",
+    "site"
+   ]
+  },
+  {
+   "name": "Light-Cake",
+   "url": "https://github.com/IzaacCoding36/Light-Cake",
+   "text": "Este repositório foi criado para compartilhar o meu projeto de Empreendedorismo, a receita do bolo Light's Cake.",
+   "fork": false,
+   "stars": 4,
+   "language": "HTML",
+   "topics": [
+    "css",
+    "html",
+    "projeto",
+    "site"
+   ]
+  },
+  {
+   "name": "Acoes-Transformadoras",
+   "url": "https://github.com/IzaacCoding36/Acoes-Transformadoras",
+   "text": "Esse repositório trata sobre ações que refletem em nosso breve futuro.",
+   "fork": false,
+   "stars": 4,
+   "language": "HTML",
+   "topics": [
+    "agrinho2023",
+    "projeto",
+    "site"
+   ]
+  },
+  {
+   "name": "IzaacWeb",
+   "url": "https://github.com/IzaacCoding36/IzaacWeb",
+   "text": "Este repositório foi criado para demonstrar o meu próprio site principal, onde divulgo meus projetos e meu portfólio.",
+   "fork": false,
+   "stars": 4,
+   "language": "HTML",
+   "topics": [
+    "site",
+    "website",
+    "development",
+    "portfolio"
+   ]
+  },
+  {
+   "name": "NeoStorage",
+   "url": "https://github.com/IzaacCoding36/NeoStorage",
+   "text": "Esse repositório foi criado para exibir um site criado usando o método para armazenar informações no LocalStorage",
+   "fork": false,
+   "stars": 4,
+   "language": "CSS",
+   "topics": [
+    "css",
+    "html",
+    "javascript",
+    "localstorage",
+    "storage"
+   ]
+  },
+  {
+   "name": "NeoTron",
+   "url": "https://github.com/IzaacCoding36/NeoTron",
+   "text": "Este repositório foi criado para demonstrar um modelo de site web com JavaScript.",
+   "fork": false,
+   "stars": 4,
+   "language": "CSS",
+   "topics": [
+    "css",
+    "html",
+    "javascript",
+    "robot"
+   ]
+  },
+  {
+   "name": "Jogo-Pong-JS",
+   "url": "https://github.com/IzaacCoding36/Jogo-Pong-JS",
+   "text": "Este repositório tem alguns códigos necessários para criar um jogo Pong.",
+   "fork": false,
+   "stars": 4,
+   "language": "JavaScript",
+   "topics": [
+    "html",
+    "javascript",
+    "p5js",
+    "pong-game"
+   ]
+  },
+  {
+   "name": "Primeiro-HTML",
+   "url": "https://github.com/IzaacCoding36/Primeiro-HTML",
+   "text": "Este repositório foi criado para exibir o primeiro arquivo HTML que eu criei.",
+   "fork": false,
+   "stars": 4,
+   "language": "HTML",
+   "topics": [
+    "html",
+    "links",
+    "rickroll"
+   ]
+  },
+  {
+   "name": "Site-da-Escola",
+   "url": "https://github.com/IzaacCoding36/Site-da-Escola",
+   "text": "Este repositório foi criado para compartilhar o meu projeto de site sobre a minha escola na qual eu estudo",
+   "fork": false,
+   "stars": 4,
+   "language": null,
+   "topics": [
+    "figma",
+    "figmadesign"
+   ]
+  },
+  {
+   "name": "Repositorio-Inicial",
+   "url": "https://github.com/IzaacCoding36/Repositorio-Inicial",
+   "text": "Primeiro repositório realizado no meu perfil como um teste.",
+   "fork": false,
+   "stars": 4,
+   "language": "HTML",
+   "topics": [
+    "curso-github-alura",
+    "html"
+   ]
+  },
+  {
+   "name": "IzaacCoding36",
+   "url": "https://github.com/IzaacCoding36/IzaacCoding36",
+   "text": "Config files for my GitHub profile.",
+   "fork": false,
+   "stars": 4,
+   "language": null,
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  },
+  {
+   "name": "Liberty-Prime-Discord-Bot",
+   "url": "https://github.com/IzaacCoding36/Liberty-Prime-Discord-Bot",
+   "text": "Este repositório foi criado para desenvolver e compartilharo site para o meu bot do discord",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": [
+    "bot",
+    "discord",
+    "discord-bot",
+    "fallout",
+    "website"
+   ]
+  },
+  {
+   "name": "Projeto-ONIA",
+   "url": "https://github.com/IzaacCoding36/Projeto-ONIA",
+   "text": "Esse repositório será utilizado para a publicação e desenvolvimento do meu projeto para a Olimpíada Nacional de Inteligência Artificial (ONIA) de 2025.",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": [
+    "algorithm",
+    "csv",
+    "machine-learning",
+    "project",
+    "python",
+    "research",
+    "xgboost-classifier"
+   ]
+  },
+  {
+   "name": "Dados-Dinamicos",
+   "url": "https://github.com/IzaacCoding36/Dados-Dinamicos",
+   "text": "Esse repositório apresenta um site criado com API para a criação de gráficos, relatando o uso de redes sociais em uma escala global",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": [
+    "api",
+    "data",
+    "redes-sociais",
+    "social-media",
+    "website"
+   ]
+  },
+  {
+   "name": "api",
+   "url": "https://github.com/IzaacCoding36/api",
+   "text": "Este repositório contém dados JSON relacionados ao uso e tendências em diferentes plataformas de redes sociais.",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": [
+    "api",
+    "json"
+   ]
+  }
+ ]
+}
