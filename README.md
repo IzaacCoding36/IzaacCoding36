@@ -14,7 +14,6 @@
 
 <a href="https://izaacweb.vercel.app/eng.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/IzaacCoding36?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-<p>Programming is cool 0101</p>
-<p>Thanks for checking up my profile!</p>
+<a href="https://metawka.github.io/expressive-profile/?from=IzaacCoding36"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
